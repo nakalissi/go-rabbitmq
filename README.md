@@ -94,5 +94,3 @@ MIT License. See `LICENSE` for details.
 Developed by [Daniel Calissi Nakatate](https://github.com/nakalissi)
 
 > This project serves as a learning and demonstration tool for microservice communication using RabbitMQ in Go.
-
-```
